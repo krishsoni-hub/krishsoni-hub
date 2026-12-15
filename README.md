@@ -1,99 +1,215 @@
-# Hi 👋, I'm Krish Soni
 
-### 🚀 Full Stack Developer | Open Source Contributor | Competitive Programmer
+<!-- ================= BANNER ================= -->
 
----
+<div align="center">
 
-## 👨‍💻 About Me
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:16002B,50:5B21B6,100:00D4FF&text=Krish%20Soni&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=Full%20Stack%20Developer%20%7C%20Open%20Source%20Contributor&descAlignY=65&descSize=16&animation=fadeIn" width="100%" />
 
-🎓 Software Engineering Student at **IIIT Sonepat**
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=9B5CFF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student+%40+IIIT+Sonepat;Full+Stack+Developer;Open+Source+Contributor;Competitive+Programmer;Building+Ideas+Into+Reality" alt="Typing SVG" />
+</a>
 
-💡 Passionate about building scalable web applications and solving real-world problems
+<br/>
 
-🌍 Active Open Source Contributor in GSSoC
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=7B2CF5&style=for-the-badge" />
 
-⚡ Competitive Programmer focused on Data Structures & Algorithms
-
-🎨 Also interested in UI/UX Design, Content Creation, and Product Development
-
----
-
-## 🚀 Current Focus
-
-* Full Stack Development (MERN)
-* System Design & Software Architecture
-* Open Source Contributions
-* Data Structures & Algorithms
-* AI-Powered Applications
+</div>
 
 ---
 
-## 🛠 Tech Stack
+<!-- ================= ABOUT ================= -->
 
-### Languages
+<h2 align="center">👋 Hey there, I'm Krish!</h2>
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript)
+<div align="center">
 
-### Frontend
+🚀 **Building the Future, One Commit at a Time**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge\&logo=tailwindcss)
+</div>
 
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visual-studio-code)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma)
+- 🎓 Software Engineering Student at **IIIT Sonepat**
+- 💻 Passionate about Full Stack Development and building scalable applications.
+- 🌍 Active Open Source Contributor in **GSSoC & EluSOC**.
+- ⚡ Competitive Programmer focused on Data Structures & Algorithms.
+- 🎨 Interested in UI/UX Design, Content Creation and Product Development.
+- 🤖 Exploring AI-powered applications and modern development tools.
 
 ---
 
-## 🌟 Featured Projects
+<!-- ================= CURRENT FOCUS ================= -->
 
-### 🎓 LearLoop - KCS
+<h2 align="center">💡 What I'm Working On</h2>
 
-A comprehensive learning and course management platform designed to streamline student engagement, course tracking, and educational workflows. Built with a focus on scalability, user experience, and modern web technologies.
+<div align="center">
+
+| Focus Area | Current Interest |
+|:---:|:---|
+| 🌐 Development | Full Stack Development (MERN) |
+| 🏗️ Architecture | System Design & Software Architecture |
+| 🌍 Open Source | Community Contributions |
+| 🧠 Problem Solving | Data Structures & Algorithms |
+| 🤖 Artificial Intelligence | AI-Powered Applications |
+
+</div>
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+<h2 align="center">⚡ Tech Arsenal</h2>
+
+<h3 align="center">💻 Programming Languages</h3>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
+
+</div>
+
+<h3 align="center">🎨 Frontend Development</h3>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
+
+</div>
+
+<h3 align="center">⚙️ Backend Development</h3>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+</div>
+
+<h3 align="center">🛠️ Tools & Design</h3>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+
+</div>
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B5CFF&icon_color=00D4FF&text_color=FFFFFF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B5CFF&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=9B5CFF&fire=00D4FF&currStreakLabel=FFFFFF" />
+
+</div>
+
+---
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+<h2 align="center">🐍 Contribution Journey</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=9B5CFF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center">
+<tr>
+<td width="50%">
+
+### 🎓 LearnLoop - KCS
+
+A comprehensive learning and course management platform designed to streamline student engagement, course tracking and educational workflows.
+
+</td>
+<td width="50%">
 
 ### 🧠 NeuroStudy Hub
 
-An AI-powered study companion that helps students organize learning resources, generate smart insights, track progress, and improve productivity through intelligent educational tools.
+An AI-powered study companion that helps students organize learning resources, generate smart insights, track progress and improve productivity.
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
 
 ### 💪 BioFlex
 
-A modern health and wellness platform focused on personalized fitness, lifestyle tracking, and user-centric experiences. Designed to provide seamless performance monitoring and engagement features.
+A modern health and wellness platform focused on personalized fitness, lifestyle tracking and user-centric experiences.
 
-✨ More projects available in my repositories — always building and exploring new ideas!
+</td>
+</tr>
+</table>
 
----
+<div align="center">
 
-## 🏆 2026 Goals
+✨ More projects available in my repositories. Always building and exploring new ideas!
 
-✅ 200+ GitHub Contributions
-
-✅ Contribute to Major Open Source Projects
-
-✅ Build Production-Ready SaaS Applications
-
-✅ Master System Design
+</div>
 
 ---
 
-## 🤝 Let's Connect
+<!-- ================= ACHIEVEMENTS ================= -->
 
-📧 Email: [your-email@example.com](mailto:skrishsoni@gmail.com)
+<h2 align="center">🏆 Achievements & Goals</h2>
 
-💼 LinkedIn: https://www.linkedin.com/in/krish-soni-1035ab314/
+<div align="center">
 
-⭐ If you like my work, consider starring my repositories!
+| Achievement | Status |
+|:---|:---:|
+| 200+ GitHub Contributions | ✅ |
+| Contribute to Major Open Source Projects | ✅ |
+| Build Production-Ready SaaS Applications | ✅ |
+| Master System Design | ✅ |
 
-### "Building, Learning, and Growing One Commit at a Time 🚀"
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+<h2 align="center">🤝 Let's Connect</h2>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/krish-soni-1035ab314/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:skrishsoni@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://krishsoni-hub.github.io/krishashish/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-7B2CF5?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 "Building, Learning, and Growing One Commit at a Time."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:5B21B6,100:00D4FF&height=120&section=footer" width="100%" />
+
+</div>
